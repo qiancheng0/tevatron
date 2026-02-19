@@ -39,6 +39,7 @@ class TrainDataset(Dataset):
             split=self.data_args.dataset_split,
             cache_dir=self.data_args.dataset_cache_dir,
             num_proc=self.data_args.num_proc,
+            trust_remote_code=True,
         )
 
         # Load corpus if provided
